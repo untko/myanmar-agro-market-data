@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="960" height="540" role="img" aria-labelledby="chart-title chart-desc">
 <title>Chick Pea (Phyu Lone) prices — Bayint Naung market</title>
-<desc id="chart-desc">Available minimum, maximum, and modal Chick Pea (Phyu Lone) prices in Bayint Naung, Yangon, from 30 Jun to 26 Nov 2026. Source wisarra; market-chain level unspecified.</desc>
+<desc id="chart-desc">Available minimum, maximum, and modal Chick Pea (Phyu Lone) prices in Bayint Naung, Yangon, from 30 Jun to 30 Nov 2026. Source wisarra; market-chain level unspecified.</desc>
 <style>
 text { font-family: Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; fill: #17212B; }
 .chart-title { font-size: 24px; font-weight: 650; }
@@ -23,47 +23,46 @@ text { font-family: Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-s
 </style>
 <rect width="960" height="540" fill="#FFFFFF"/>
 <text id="chart-title" x="100" y="48" class="chart-title">Chick Pea (Phyu Lone) prices — Bayint Naung market</text>
-<text x="100" y="76" class="subtitle">Yangon · wisarra · tier unspecified · MMK per 1 viss · 17 weekly observations · 30 Jun–26 Nov 2026</text>
+<text x="100" y="76" class="subtitle">Yangon · wisarra · tier unspecified · MMK per 1 viss · 18 weekly observations · 30 Jun–30 Nov 2026</text>
 <line x1="100" y1="130.0" x2="810" y2="130.0" class="grid"/>
-<text x="85" y="134.0" text-anchor="end" class="axis">4,553,240</text>
+<text x="85" y="134.0" text-anchor="end" class="axis">4,575,640</text>
 <line x1="100" y1="210.0" x2="810" y2="210.0" class="grid"/>
-<text x="85" y="214.0" text-anchor="end" class="axis">4,157,370</text>
+<text x="85" y="214.0" text-anchor="end" class="axis">4,173,570</text>
 <line x1="100" y1="290.0" x2="810" y2="290.0" class="grid"/>
-<text x="85" y="294.0" text-anchor="end" class="axis">3,761,500</text>
+<text x="85" y="294.0" text-anchor="end" class="axis">3,771,500</text>
 <line x1="100" y1="370.0" x2="810" y2="370.0" class="grid"/>
-<text x="85" y="374.0" text-anchor="end" class="axis">3,365,630</text>
+<text x="85" y="374.0" text-anchor="end" class="axis">3,369,430</text>
 <line x1="100" y1="450.0" x2="810" y2="450.0" class="grid"/>
-<text x="85" y="454.0" text-anchor="end" class="axis">2,969,760</text>
-<path d="M 100.0 419.0 L 136.6 418.6" class="maximum"/>
-<path d="M 284.6 399.4 L 313.3 406.5 L 346.7 402.1 L 380.2 375.2 L 404.0 372.6 L 442.2 342.8 L 475.7 345.9 L 509.1 330.7" class="maximum"/>
-<path d="M 642.8 266.1 L 676.3 255.9 L 714.5 174.1 L 747.9 182.2 L 771.8 161.0 L 810.0 161.0" class="maximum"/>
+<text x="85" y="454.0" text-anchor="end" class="axis">2,967,360</text>
+<path d="M 100.0 419.0 L 135.6 418.6" class="maximum"/>
+<path d="M 279.8 399.7 L 307.7 406.7 L 340.3 402.3 L 372.8 375.9 L 396.1 373.3 L 433.3 344.0 L 465.8 347.0 L 498.4 332.1" class="maximum"/>
+<path d="M 628.6 268.4 L 661.2 258.5 L 698.4 177.9 L 730.9 185.8 L 754.2 164.9 L 791.4 164.9 L 810.0 161.0" class="maximum"/>
 <circle cx="100.0" cy="419.0" r="4.5" class="point-max"/>
-<circle cx="136.6" cy="418.6" r="4.5" class="point-max"/>
-<circle cx="284.6" cy="399.4" r="4.5" class="point-max"/>
-<circle cx="313.3" cy="406.5" r="4.5" class="point-max"/>
-<circle cx="346.7" cy="402.1" r="4.5" class="point-max"/>
-<circle cx="380.2" cy="375.2" r="4.5" class="point-max"/>
-<circle cx="404.0" cy="372.6" r="4.5" class="point-max"/>
-<circle cx="442.2" cy="342.8" r="4.5" class="point-max"/>
-<circle cx="475.7" cy="345.9" r="4.5" class="point-max"/>
-<circle cx="509.1" cy="330.7" r="4.5" class="point-max"/>
-<circle cx="580.7" cy="252.7" r="4.5" class="point-max"/>
-<circle cx="642.8" cy="266.1" r="4.5" class="point-max"/>
-<circle cx="676.3" cy="255.9" r="4.5" class="point-max"/>
-<circle cx="714.5" cy="174.1" r="4.5" class="point-max"/>
-<circle cx="747.9" cy="182.2" r="4.5" class="point-max"/>
-<circle cx="771.8" cy="161.0" r="4.5" class="point-max"/>
+<circle cx="135.6" cy="418.6" r="4.5" class="point-max"/>
+<circle cx="279.8" cy="399.7" r="4.5" class="point-max"/>
+<circle cx="307.7" cy="406.7" r="4.5" class="point-max"/>
+<circle cx="340.3" cy="402.3" r="4.5" class="point-max"/>
+<circle cx="372.8" cy="375.9" r="4.5" class="point-max"/>
+<circle cx="396.1" cy="373.3" r="4.5" class="point-max"/>
+<circle cx="433.3" cy="344.0" r="4.5" class="point-max"/>
+<circle cx="465.8" cy="347.0" r="4.5" class="point-max"/>
+<circle cx="498.4" cy="332.1" r="4.5" class="point-max"/>
+<circle cx="568.2" cy="255.3" r="4.5" class="point-max"/>
+<circle cx="628.6" cy="268.4" r="4.5" class="point-max"/>
+<circle cx="661.2" cy="258.5" r="4.5" class="point-max"/>
+<circle cx="698.4" cy="177.9" r="4.5" class="point-max"/>
+<circle cx="730.9" cy="185.8" r="4.5" class="point-max"/>
+<circle cx="754.2" cy="164.9" r="4.5" class="point-max"/>
+<circle cx="791.4" cy="164.9" r="4.5" class="point-max"/>
 <circle cx="810.0" cy="161.0" r="4.5" class="point-max"/>
 <text x="100.0" y="484" text-anchor="middle" class="axis">30 Jun</text>
-<text x="284.6" y="484" text-anchor="middle" class="axis">8 Aug</text>
-<text x="346.7" y="484" text-anchor="middle" class="axis">21 Aug</text>
-<text x="404.0" y="484" text-anchor="middle" class="axis">2 Sep</text>
-<text x="475.7" y="484" text-anchor="middle" class="axis">17 Sep</text>
-<text x="580.7" y="484" text-anchor="middle" class="axis">9 Oct</text>
-<text x="676.3" y="484" text-anchor="middle" class="axis">29 Oct</text>
-<text x="747.9" y="484" text-anchor="middle" class="axis">13 Nov</text>
-<text x="810.0" y="484" text-anchor="middle" class="axis">26 Nov</text>
-<text x="825.0" y="165.0" class="direct-label maximum-label">Maximum · 4,400,000</text>
+<text x="307.7" y="484" text-anchor="middle" class="axis">14 Aug</text>
+<text x="396.1" y="484" text-anchor="middle" class="axis">2 Sep</text>
+<text x="498.4" y="484" text-anchor="middle" class="axis">24 Sep</text>
+<text x="661.2" y="484" text-anchor="middle" class="axis">29 Oct</text>
+<text x="754.2" y="484" text-anchor="middle" class="axis">18 Nov</text>
+<text x="810.0" y="484" text-anchor="middle" class="axis">30 Nov</text>
+<text x="825.0" y="165.0" class="direct-label maximum-label">Maximum · 4,420,000</text>
 <text x="28" y="290.0" text-anchor="middle" class="axis" transform="rotate(-90 28 290.0)">Price (MMK)</text>
-<text x="100" y="512" class="source">Source: wisarra.com · Last observation 26 Nov 2026</text>
+<text x="100" y="512" class="source">Source: wisarra.com · Last observation 30 Nov 2026</text>
 </svg>
