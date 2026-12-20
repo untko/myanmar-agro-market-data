@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="960" height="540" role="img" aria-labelledby="chart-title chart-desc">
 <title>Chick Pea (929) (New) prices — Mandalay market</title>
-<desc id="chart-desc">Available minimum, maximum, and modal Chick Pea (929) (New) prices in Mandalay, Mandalay, from 30 Jun to 1 Dec 2026. Source wisarra; market-chain level unspecified.</desc>
+<desc id="chart-desc">Available minimum, maximum, and modal Chick Pea (929) (New) prices in Mandalay, Mandalay, from 30 Jun to 21 Dec 2026. Source wisarra; market-chain level unspecified.</desc>
 <style>
 text { font-family: Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; fill: #17212B; }
 .chart-title { font-size: 24px; font-weight: 650; }
@@ -23,7 +23,7 @@ text { font-family: Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-s
 </style>
 <rect width="960" height="540" fill="#FFFFFF"/>
 <text id="chart-title" x="100" y="48" class="chart-title">Chick Pea (929) (New) prices — Mandalay market</text>
-<text x="100" y="76" class="subtitle">Mandalay · wisarra · tier unspecified · MMK per 56 viss · 18 weekly observations · 30 Jun–1 Dec 2026</text>
+<text x="100" y="76" class="subtitle">Mandalay · wisarra · tier unspecified · MMK per 56 viss · 19 weekly observations · 30 Jun–21 Dec 2026</text>
 <line x1="100" y1="130.0" x2="810" y2="130.0" class="grid"/>
 <text x="85" y="134.0" text-anchor="end" class="axis">251,125</text>
 <line x1="100" y1="210.0" x2="810" y2="210.0" class="grid"/>
@@ -34,60 +34,62 @@ text { font-family: Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-s
 <text x="85" y="374.0" text-anchor="end" class="axis">208,188</text>
 <line x1="100" y1="450.0" x2="810" y2="450.0" class="grid"/>
 <text x="85" y="454.0" text-anchor="end" class="axis">193,875</text>
-<polygon points="100.0,415.8 135.4,359.9 135.4,348.7 100.0,371.0" class="range"/>
-<polygon points="278.6,320.7 306.4,304.0 338.7,203.4 338.7,192.2 306.4,276.0 278.6,304.0" class="range"/>
-<polygon points="394.1,292.8 431.1,231.3 463.5,248.1 463.5,220.1 431.1,220.1 394.1,259.3" class="range"/>
-<polygon points="625.2,231.3 657.5,231.3 694.5,248.1 726.8,248.1 749.9,259.3 786.9,259.3 810.0,248.1 810.0,164.2 786.9,231.3 749.9,231.3 726.8,231.3 694.5,236.9 657.5,220.1 625.2,220.1" class="range"/>
-<path d="M 100.0 415.8 L 135.4 359.9" class="minimum"/>
-<path d="M 278.6 320.7 L 306.4 304.0 L 338.7 203.4" class="minimum"/>
-<path d="M 394.1 292.8 L 431.1 231.3 L 463.5 248.1" class="minimum"/>
-<path d="M 625.2 231.3 L 657.5 231.3 L 694.5 248.1 L 726.8 248.1 L 749.9 259.3 L 786.9 259.3 L 810.0 248.1" class="minimum"/>
-<path d="M 100.0 371.0 L 135.4 348.7" class="maximum"/>
-<path d="M 278.6 304.0 L 306.4 276.0 L 338.7 192.2 L 371.0 248.1 L 394.1 259.3 L 431.1 220.1 L 463.5 220.1 L 495.8 231.3" class="maximum"/>
-<path d="M 625.2 220.1 L 657.5 220.1 L 694.5 236.9 L 726.8 231.3 L 749.9 231.3 L 786.9 231.3 L 810.0 164.2" class="maximum"/>
+<polygon points="100.0,415.8 131.3,359.9 131.3,348.7 100.0,371.0" class="range"/>
+<polygon points="258.1,320.7 282.6,304.0 311.2,203.4 311.2,192.2 282.6,276.0 258.1,304.0" class="range"/>
+<polygon points="360.3,292.8 393.0,231.3 421.6,248.1 421.6,220.1 393.0,220.1 360.3,259.3" class="range"/>
+<polygon points="564.7,231.3 593.3,231.3 626.0,248.1 654.6,248.1 675.1,259.3 707.8,259.3 728.2,248.1 728.2,164.2 707.8,231.3 675.1,231.3 654.6,231.3 626.0,236.9 593.3,220.1 564.7,220.1" class="range"/>
+<path d="M 100.0 415.8 L 131.3 359.9" class="minimum"/>
+<path d="M 258.1 320.7 L 282.6 304.0 L 311.2 203.4" class="minimum"/>
+<path d="M 360.3 292.8 L 393.0 231.3 L 421.6 248.1" class="minimum"/>
+<path d="M 564.7 231.3 L 593.3 231.3 L 626.0 248.1 L 654.6 248.1 L 675.1 259.3 L 707.8 259.3 L 728.2 248.1" class="minimum"/>
+<path d="M 100.0 371.0 L 131.3 348.7" class="maximum"/>
+<path d="M 258.1 304.0 L 282.6 276.0 L 311.2 192.2 L 339.8 248.1 L 360.3 259.3 L 393.0 220.1 L 421.6 220.1 L 450.2 231.3" class="maximum"/>
+<path d="M 564.7 220.1 L 593.3 220.1 L 626.0 236.9 L 654.6 231.3 L 675.1 231.3 L 707.8 231.3 L 728.2 164.2" class="maximum"/>
 <circle cx="100.0" cy="415.8" r="4" class="point-min"/>
-<circle cx="135.4" cy="359.9" r="4" class="point-min"/>
-<circle cx="278.6" cy="320.7" r="4" class="point-min"/>
-<circle cx="306.4" cy="304.0" r="4" class="point-min"/>
-<circle cx="338.7" cy="203.4" r="4" class="point-min"/>
-<circle cx="394.1" cy="292.8" r="4" class="point-min"/>
-<circle cx="431.1" cy="231.3" r="4" class="point-min"/>
-<circle cx="463.5" cy="248.1" r="4" class="point-min"/>
-<circle cx="565.1" cy="259.3" r="4" class="point-min"/>
-<circle cx="625.2" cy="231.3" r="4" class="point-min"/>
-<circle cx="657.5" cy="231.3" r="4" class="point-min"/>
-<circle cx="694.5" cy="248.1" r="4" class="point-min"/>
-<circle cx="726.8" cy="248.1" r="4" class="point-min"/>
-<circle cx="749.9" cy="259.3" r="4" class="point-min"/>
-<circle cx="786.9" cy="259.3" r="4" class="point-min"/>
-<circle cx="810.0" cy="248.1" r="4" class="point-min"/>
+<circle cx="131.3" cy="359.9" r="4" class="point-min"/>
+<circle cx="258.1" cy="320.7" r="4" class="point-min"/>
+<circle cx="282.6" cy="304.0" r="4" class="point-min"/>
+<circle cx="311.2" cy="203.4" r="4" class="point-min"/>
+<circle cx="360.3" cy="292.8" r="4" class="point-min"/>
+<circle cx="393.0" cy="231.3" r="4" class="point-min"/>
+<circle cx="421.6" cy="248.1" r="4" class="point-min"/>
+<circle cx="511.5" cy="259.3" r="4" class="point-min"/>
+<circle cx="564.7" cy="231.3" r="4" class="point-min"/>
+<circle cx="593.3" cy="231.3" r="4" class="point-min"/>
+<circle cx="626.0" cy="248.1" r="4" class="point-min"/>
+<circle cx="654.6" cy="248.1" r="4" class="point-min"/>
+<circle cx="675.1" cy="259.3" r="4" class="point-min"/>
+<circle cx="707.8" cy="259.3" r="4" class="point-min"/>
+<circle cx="728.2" cy="248.1" r="4" class="point-min"/>
+<circle cx="810.0" cy="175.4" r="4" class="point-min"/>
 <circle cx="100.0" cy="371.0" r="4.5" class="point-max"/>
-<circle cx="135.4" cy="348.7" r="4.5" class="point-max"/>
-<circle cx="278.6" cy="304.0" r="4.5" class="point-max"/>
-<circle cx="306.4" cy="276.0" r="4.5" class="point-max"/>
-<circle cx="338.7" cy="192.2" r="4.5" class="point-max"/>
-<circle cx="371.0" cy="248.1" r="4.5" class="point-max"/>
-<circle cx="394.1" cy="259.3" r="4.5" class="point-max"/>
-<circle cx="431.1" cy="220.1" r="4.5" class="point-max"/>
-<circle cx="463.5" cy="220.1" r="4.5" class="point-max"/>
-<circle cx="495.8" cy="231.3" r="4.5" class="point-max"/>
-<circle cx="565.1" cy="248.1" r="4.5" class="point-max"/>
-<circle cx="625.2" cy="220.1" r="4.5" class="point-max"/>
-<circle cx="657.5" cy="220.1" r="4.5" class="point-max"/>
-<circle cx="694.5" cy="236.9" r="4.5" class="point-max"/>
-<circle cx="726.8" cy="231.3" r="4.5" class="point-max"/>
-<circle cx="749.9" cy="231.3" r="4.5" class="point-max"/>
-<circle cx="786.9" cy="231.3" r="4.5" class="point-max"/>
+<circle cx="131.3" cy="348.7" r="4.5" class="point-max"/>
+<circle cx="258.1" cy="304.0" r="4.5" class="point-max"/>
+<circle cx="282.6" cy="276.0" r="4.5" class="point-max"/>
+<circle cx="311.2" cy="192.2" r="4.5" class="point-max"/>
+<circle cx="339.8" cy="248.1" r="4.5" class="point-max"/>
+<circle cx="360.3" cy="259.3" r="4.5" class="point-max"/>
+<circle cx="393.0" cy="220.1" r="4.5" class="point-max"/>
+<circle cx="421.6" cy="220.1" r="4.5" class="point-max"/>
+<circle cx="450.2" cy="231.3" r="4.5" class="point-max"/>
+<circle cx="511.5" cy="248.1" r="4.5" class="point-max"/>
+<circle cx="564.7" cy="220.1" r="4.5" class="point-max"/>
+<circle cx="593.3" cy="220.1" r="4.5" class="point-max"/>
+<circle cx="626.0" cy="236.9" r="4.5" class="point-max"/>
+<circle cx="654.6" cy="231.3" r="4.5" class="point-max"/>
+<circle cx="675.1" cy="231.3" r="4.5" class="point-max"/>
+<circle cx="707.8" cy="231.3" r="4.5" class="point-max"/>
+<circle cx="728.2" cy="164.2" r="4.5" class="point-max"/>
 <circle cx="810.0" cy="164.2" r="4.5" class="point-max"/>
 <text x="100.0" y="484" text-anchor="middle" class="axis">30 Jun</text>
-<text x="306.4" y="484" text-anchor="middle" class="axis">14 Aug</text>
-<text x="394.1" y="484" text-anchor="middle" class="axis">2 Sep</text>
-<text x="495.8" y="484" text-anchor="middle" class="axis">24 Sep</text>
-<text x="657.5" y="484" text-anchor="middle" class="axis">29 Oct</text>
-<text x="749.9" y="484" text-anchor="middle" class="axis">18 Nov</text>
-<text x="810.0" y="484" text-anchor="middle" class="axis">1 Dec</text>
-<text x="825.0" y="168.2" class="direct-label maximum-label">Maximum · 245,000</text>
-<text x="825.0" y="252.1" class="direct-label minimum-label">Minimum · 230,000</text>
+<text x="282.6" y="484" text-anchor="middle" class="axis">14 Aug</text>
+<text x="360.3" y="484" text-anchor="middle" class="axis">2 Sep</text>
+<text x="450.2" y="484" text-anchor="middle" class="axis">24 Sep</text>
+<text x="593.3" y="484" text-anchor="middle" class="axis">29 Oct</text>
+<text x="675.1" y="484" text-anchor="middle" class="axis">18 Nov</text>
+<text x="810.0" y="484" text-anchor="middle" class="axis">21 Dec</text>
+<text x="825.0" y="156.2" class="direct-label maximum-label">Maximum · 245,000</text>
+<text x="825.0" y="191.4" class="direct-label minimum-label">Minimum · 243,000</text>
 <text x="28" y="290.0" text-anchor="middle" class="axis" transform="rotate(-90 28 290.0)">Price (MMK)</text>
-<text x="100" y="512" class="source">Source: wisarra.com · Last observation 1 Dec 2026</text>
+<text x="100" y="512" class="source">Source: wisarra.com · Last observation 21 Dec 2026</text>
 </svg>
